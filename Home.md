@@ -2,7 +2,7 @@ Trabajo Grupal 20221001 DSwDM.
 
 Desarrollo de trabajo
 
-+ DESARROLLO DE SOFTWARE DIRIGIDO POR MODELOS Conceptos teóricos y su aplicación práctica
++ [Conceptos teóricos y su aplicación práctica](https://github.com/pdjarapa/wiki-clase01/wiki/DESARROLLO-DE-SOFTWARE-DIRIGIDO-POR-MODELOS)
 
 + El ciclo de vida dirigido por modelos
 + Orígenes de MDD
