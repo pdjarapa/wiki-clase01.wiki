@@ -27,3 +27,5 @@ Estos modelos al estar enfocados en un alto nivel, no son agentes de cambio cuan
 
 **POSIBILIDAD DE DEMORAR LAS DECISIONES TECNOLÓGICAS**:
 En este paradigma, durante las primeras etapas del desarrollo, se focaliza más en el modelado de la solución, permitiendo escoger un plataforma tecnológica en etapas más maduras del desarrollo del software una vez que se posea la información necesaria para la elección de la misma.
+
+[<<<](https://github.com/pdjarapa/wiki-clase01/wiki/Or%C3%ADgenes-de-Desarrollo-de-Software-Dirigido-por-Modelos-MDD)
