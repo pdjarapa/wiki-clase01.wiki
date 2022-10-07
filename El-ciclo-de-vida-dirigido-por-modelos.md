@@ -12,6 +12,6 @@ En el desarrollo de software tradicional, las transformaciones de modelo a model
 
 Muchas herramientas pueden transformar un PSM a código; no hay nada nuevo en eso. Dado que un PSM es un modelo muy cercano al código, esta transformación no es demasiado compleja. Lo novedoso que propone MDD es que las transformaciones entre modelos (por ejemplo de un PIM a PSMs) sean automatizadas.
 
-
+![Figura Los tres pasos principales en el proceso de desarrollo MDD](https://github.com/pdjarapa/wiki-clase01/raw/main/pimtopsm.png)
 
 [<<<](https://github.com/pdjarapa/wiki-clase01/wiki/DESARROLLO-DE-SOFTWARE-DIRIGIDO-POR-MODELOS)    [>>>](https://github.com/pdjarapa/wiki-clase01/wiki/Or%C3%ADgenes-de-Desarrollo-de-Software-Dirigido-por-Modelos-MDD)
