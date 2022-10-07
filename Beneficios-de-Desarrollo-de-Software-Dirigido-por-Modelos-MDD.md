@@ -9,3 +9,12 @@ adaptarse a los cambios es un requerimiento clave para los negocios, y los siste
 
 **CONSISTENCIA**:
 La aplicación manual de las prácticas de codificación y diseño es una tarea propensa a errores. A través de la automatización MDD favorece la generación consistente de los artefactos.
+
+**REUSO**:
+Esta inversión se va amortizando a medida que los modelos y las transformaciones son reusados, el reuso de artefactos ya probados incrementa la confianza en el desarrollo de nuevas funcionalidades y reduce los riesgos ya que los temas técnicos han sido previamente resueltos.
+
+**MEJORAS EN LA COMUNICACIÓN CON LOS USUARIOS**:
+Los modelos están enfocados en el dominio del problema obviando detalles poco relevantes en el comportamiento lógico del sistema, ayudando a alinear de mejor manera al software con los objetivos del usuario.
+
+**MEJORAS EN LA COMUNICACIÓN ENTRE LOS DESARROLLADORES**:
+Con esta ayuda se ahorrará tiempo en el análisis y desarrollo del software ya que podremos enfocar nuestra miradas a otros aspectos del mismo. Es válido acotar que dicho modelo no solo es útil para la documentación, sino que estos forman parte del sistema, permitiendo a estos siempre estar conectados.
