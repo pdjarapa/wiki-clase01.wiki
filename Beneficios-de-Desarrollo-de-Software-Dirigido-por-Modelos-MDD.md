@@ -18,3 +18,12 @@ Los modelos están enfocados en el dominio del problema obviando detalles poco r
 
 **MEJORAS EN LA COMUNICACIÓN ENTRE LOS DESARROLLADORES**:
 Con esta ayuda se ahorrará tiempo en el análisis y desarrollo del software ya que podremos enfocar nuestra miradas a otros aspectos del mismo. Es válido acotar que dicho modelo no solo es útil para la documentación, sino que estos forman parte del sistema, permitiendo a estos siempre estar conectados.
+
+**CAPTURA DE LA EXPERIENCIA**:
+Cuando el personal experto plasma su conocimiento en estos modelos, permiten al resto del equipo nutrirse de este conocimiento por la fácil comprensión del modelado, sin la necesidad de una explicación adicional.
+
+**LOS MODELOS SON PRODUCTOS DE LARGA DURACIÓN**:
+Estos modelos al estar enfocados en un alto nivel, no son agentes de cambio cuando se trata de alguna actualización en sus plataformas, a menos que algún proceso del negocio lo requiera.
+
+**POSIBILIDAD DE DEMORAR LAS DECISIONES TECNOLÓGICAS**:
+En este paradigma, durante las primeras etapas del desarrollo, se focaliza más en el modelado de la solución, permitiendo escoger un plataforma tecnológica en etapas más maduras del desarrollo del software una vez que se posea la información necesaria para la elección de la misma.
