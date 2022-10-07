@@ -1,3 +1,4 @@
+![](https://github.com/pdjarapa/wiki-clase01/raw/main/ciclo%20de%20vida%20MDD.png)
 Se identifican las mismas fases. Una de las mayores diferencias está en el tipo de los artefactos que se crean durante el proceso de desarrollo, es decir, modelos que pueden ser comprendidos por una computadora.
 
 Existen distintos tipos de modelos:
