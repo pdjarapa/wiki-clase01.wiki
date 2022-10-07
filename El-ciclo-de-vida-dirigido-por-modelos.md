@@ -11,3 +11,5 @@ Modelos que representan el código fuente en sí mismo, (IMs (Implementation Mod
 En el desarrollo de software tradicional, las transformaciones de modelo a modelo, o de modelo a código son hechas mayormente con intervención humana. pero generalmente no van más allá de la generación de algún esqueleto de código que luego se debe completar manualmente.
 
 Muchas herramientas pueden transformar un PSM a código; no hay nada nuevo en eso. Dado que un PSM es un modelo muy cercano al código, esta transformación no es demasiado compleja. Lo novedoso que propone MDD es que las transformaciones entre modelos (por ejemplo de un PIM a PSMs) sean automatizadas.
+
+[<<<](https://github.com/pdjarapa/wiki-clase01/wiki/DESARROLLO-DE-SOFTWARE-DIRIGIDO-POR-MODELOS)    [>>>](https://github.com/pdjarapa/wiki-clase01/wiki/Or%C3%ADgenes-de-Desarrollo-de-Software-Dirigido-por-Modelos-MDD)
