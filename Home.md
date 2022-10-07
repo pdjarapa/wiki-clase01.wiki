@@ -1,5 +1,5 @@
 Trabajo Grupal 20221001 DSwDM.
-
+![](https://github.com/pdjarapa/wiki-clase01/raw/main/Nuevo-proyecto-68.jpg)
 Desarrollo de trabajo
 
 + [Conceptos teóricos y su aplicación práctica](https://github.com/pdjarapa/wiki-clase01/wiki/DESARROLLO-DE-SOFTWARE-DIRIGIDO-POR-MODELOS)
